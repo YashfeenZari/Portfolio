@@ -22,7 +22,7 @@ export const projects: Project[] = [
       'Optimized typography, spacing, and contrast for readability across desktop and mobile devices',
       'Integrated motion interactions and section transitions while maintaining accessibility-focused navigation',
     ],
-    url: '/#home',
+    url: 'https://portfolio-phi-five-ao3r2tbobt.vercel.app/',
     tags: ['React', 'TypeScript', 'Tailwind', 'Framer Motion'],
     thumb: 'projects/portfolio-v1-thumb.png',
   },
