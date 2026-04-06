@@ -28,7 +28,7 @@ export const projects: Project[] = [
   },
   {
     id: 'encode-lms',
-    title: 'encode LMS',
+    title: 'Encode LMS',
     description: 'A structured learning platform evolving into an AI-powered guided learning experience.',
     summary: 'A structured learning platform evolving into an AI-powered guided learning experience.',
     highlights: [
