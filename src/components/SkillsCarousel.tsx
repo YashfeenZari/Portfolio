@@ -29,18 +29,22 @@ function SkillCard({
   return (
     <article
       className={[
-        'flex min-h-[260px] flex-col rounded-2xl border border-neutral-200 p-5 sm:min-h-[280px] sm:p-6',
-        'bg-gradient-to-br from-white via-[#f6fbff] to-[#e8f2fa]',
-        'transition-[transform,box-shadow] duration-300 ease-out',
-        'hover:-translate-y-0.5 hover:border-[#93c6e7]/75 hover:shadow-[0_12px_24px_-20px_rgba(8,2,2,0.45)]',
+        'flex flex-col rounded-2xl border border-neutral-200/95 bg-white p-5 sm:p-6',
+        'transition-[transform,box-shadow,border-color,background-color] duration-300 ease-out',
+        'hover:-translate-y-0.5 hover:border-[#93c6e7]/70 hover:bg-[#f9fcff]',
+        'hover:shadow-[0_14px_30px_-24px_rgba(30,64,92,0.28)]',
       ].join(' ')}
     >
-      <div className="flex shrink-0 items-center justify-between gap-3 border-b border-neutral-200 pb-3">
-        <h3 className="font-display text-base font-bold leading-tight tracking-tight text-neutral-900 sm:text-lg">
-          <span className="text-neutral-400">{n}.</span> {group.title}
+      <div className="flex shrink-0 items-center justify-between gap-3 border-b border-neutral-200/90 pb-3">
+        <h3 className="font-display text-[17px] font-bold leading-tight tracking-tight text-neutral-900 sm:text-[18px]">
+          <span className="mr-1 text-[15px] font-semibold text-neutral-400">{n}.</span>
+          {group.title}
         </h3>
-        <span className="shrink-0 text-lg opacity-80 sm:text-xl" aria-hidden>
-          {group.icon}
+        <span
+          className="h-2.5 w-2.5 shrink-0 rounded-full border border-[#93c6e7]/80 bg-[#93c6e7]/35"
+          aria-hidden
+        >
+          {' '}
         </span>
       </div>
 
@@ -51,9 +55,9 @@ function SkillCard({
         {group.items.slice(0, 4).map((item) => (
           <li
             key={item}
-            className="flex gap-3 py-0.5 text-[13px] leading-snug text-neutral-700 sm:text-sm"
+            className="flex gap-3 py-0.5 text-[13px] leading-snug text-neutral-800 sm:text-sm"
           >
-            <span className="mt-[0.42em] h-1.5 w-1.5 shrink-0 rounded-full bg-[#93c6e7]" aria-hidden />
+            <span className="mt-[0.42em] h-1.5 w-1.5 shrink-0 rounded-full bg-[#7fb8df]" aria-hidden />
             <span>{item}</span>
           </li>
         ))}

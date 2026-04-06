@@ -97,16 +97,11 @@ export function ProjectGrid({ projects }: { projects: Project[] }) {
               </div>
               <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
                 <div className="flex flex-wrap gap-2">
-                  {p.tags.slice(0, 3).map((t) => (
+                  {p.tags.map((t) => (
                     <span key={t} className="rounded-full border border-neutral-200/80 bg-neutral-50/70 px-2.5 py-0.5 text-[11px] font-medium text-neutral-600">
                       ● {t}
                     </span>
                   ))}
-                  {p.tags.length > 3 ? (
-                    <span className="rounded-full border border-neutral-200/80 bg-neutral-50/70 px-2.5 py-0.5 text-[11px] font-medium text-neutral-500">
-                      +{p.tags.length - 3}
-                    </span>
-                  ) : null}
                 </div>
                 <span className="inline-flex items-center rounded-full border border-[#8fc4e9]/80 bg-[#8fc4e9]/15 px-3 py-1 text-[11px] font-semibold text-[#305b79] transition group-hover:bg-[#8fc4e9]/25">
                   View Project
