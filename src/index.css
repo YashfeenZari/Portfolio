@@ -1,0 +1,108 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Sora', ui-sans-serif, system-ui, sans-serif;
+
+  --color-neutral-50: #f8fdff;
+  --color-neutral-100: #f9fcff;
+  --color-neutral-200: #edf4f9;
+  --color-neutral-300: #dce8f1;
+  --color-neutral-400: #bdcfdd;
+  --color-neutral-500: #93c6e7;
+  --color-neutral-600: #6ea8cf;
+  --color-neutral-700: #4f7ea5;
+  --color-neutral-800: #355d80;
+  --color-neutral-900: #080202;
+  --color-neutral-950: #040101;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  @apply bg-neutral-100 text-neutral-900 antialiased font-sans text-[15px] leading-relaxed;
+  background-image: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.985) 0%,
+    rgba(243, 251, 255, 0.92) 52%,
+    rgba(235, 246, 252, 0.86) 100%
+  );
+  overflow-x: hidden;
+}
+
+@keyframes hex-drift {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-10px, -6px) scale(1.015);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hex-live {
+    animation: hex-drift 26s ease-in-out infinite alternate;
+  }
+}
+
+::selection {
+  @apply bg-neutral-900 text-white;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+/* Skills: infinite horizontal slide — pauses on .group-hover/skills */
+@keyframes skills-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-skills-marquee {
+  animation: skills-marquee 55s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-skills-marquee {
+    animation: none;
+  }
+}
+
+/* Skills carousel — hide scrollbar, keep swipe/scroll */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
