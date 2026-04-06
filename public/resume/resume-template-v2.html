@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yashfeen Makbul Zari - Resume</title>
+    <style>
+      :root {
+        --ink: #1f2937;
+        --muted: #4b5563;
+        --line: #23b2ad;
+        --accent-left: #483ca8;
+        --accent-right: #2ec4b6;
+        --paper: #ffffff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #edf0f4;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: var(--ink);
+      }
+      .page {
+        width: 210mm;
+        min-height: 296mm;
+        margin: 8mm auto;
+        background: var(--paper);
+        padding: 10mm 12mm 9mm;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+      }
+      .header {
+        text-align: center;
+      }
+      .name {
+        margin: 0;
+        font-size: 36px;
+        line-height: 1;
+        font-weight: 700;
+        color: #26323f;
+      }
+      .title-bar {
+        margin-top: 8px;
+        background: linear-gradient(90deg, var(--accent-left), var(--accent-right));
+        color: #fff;
+        font-size: 16px;
+        font-weight: 700;
+        padding: 6px 12px;
+      }
+      .contact-bar {
+        padding: 6px 4px 2px;
+        font-size: 10px;
+        color: #374151;
+        line-height: 1.2;
+        white-space: nowrap;
+      }
+      .contact-bar a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .section {
+        margin-top: 11px;
+      }
+      .section h2 {
+        margin: 0 0 5px;
+        font-size: 15px;
+        color: #2f3f4e;
+        text-transform: uppercase;
+        font-weight: 700;
+        border-bottom: 4px solid var(--line);
+        padding-bottom: 3px;
+      }
+      p,
+      li {
+        margin: 0;
+        font-size: 11px;
+        line-height: 1.35;
+      }
+      ul {
+        margin: 2px 0 0;
+        padding-left: 14px;
+      }
+      li {
+        margin: 0 0 2px;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 6px;
+        align-items: baseline;
+        margin-top: 2px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      .right-col {
+        text-align: right;
+      }
+      .date,
+      .location {
+        color: var(--muted);
+        font-size: 10.5px;
+        white-space: nowrap;
+      }
+      .small {
+        font-size: 10.5px;
+        color: var(--muted);
+      }
+      .project {
+        margin-top: 10px;
+      }
+      .project-title {
+        font-weight: 800;
+        font-size: 12px;
+      }
+      .project-sub {
+        margin: 1px 0 0 16px;
+        padding: 0;
+      }
+      .project-sub li {
+        margin-bottom: 2px;
+      }
+      .project-link {
+        color: #2a648f;
+        text-decoration: none;
+        font-size: 10.5px;
+      }
+      .twocol {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px 22px;
+      }
+      @media print {
+        body {
+          background: #fff;
+        }
+        .page {
+          margin: 0;
+          width: auto;
+          min-height: auto;
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <h1 class="name">Yashfeen Makbul Zari</h1>
+        <div class="title-bar">Software Engineer</div>
+        <div class="contact-bar">
+          +91 9664736875 &nbsp; | &nbsp;
+          <a href="mailto:yashfeenzari@eng.rizvi.edu.in">yashfeenzari@eng.rizvi.edu.in</a>
+          &nbsp; | &nbsp;
+          <a href="https://www.linkedin.com/in/yashfeen-zari-6b6b1722b">linkedin.com/in/yashfeen-zari-6b6b1722b</a>
+          &nbsp; | &nbsp;
+          <a href="https://github.com/yashfeenzari">github.com/yashfeenzari</a>
+          &nbsp; | &nbsp; Mumbai, India
+        </div>
+      </header>
+
+      <section class="section">
+        <h2>Summary</h2>
+        <p>
+          Frontend-focused software engineer with strong UI/UX execution skills and hands-on
+          experience building responsive web applications using React, JavaScript, HTML, and CSS.
+          Known for clean interfaces, structured component architecture, and user-first product
+          thinking.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Professional Experience</h2>
+        <div class="row">
+          <div><strong>Software Development Intern</strong> · <span class="muted">Kodnest Technologies</span></div>
+          <div class="right-col"><div class="date">Jan 2025 - Present</div></div>
+        </div>
+        <ul>
+          <li>Working on Java, MySQL, frontend technologies, and manual testing in practical workflows.</li>
+          <li>Contributing to real-world tasks while learning industry engineering practices.</li>
+        </ul>
+        <div class="row" style="margin-top: 6px">
+          <div><strong>Coding Instructor</strong> · <span class="muted">Codingal</span></div>
+          <div class="right-col"><div class="date">Nov 2024 - Oct 2025</div></div>
+        </div>
+        <ul>
+          <li>Led live coding sessions for grades 9-12 across frontend and backend fundamentals.</li>
+          <li>Mentored students on logic building, OOP, debugging, and mini-project implementation.</li>
+          <li>Reviewed assignments to improve code quality and cross-functional communication.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Key Development Projects</h2>
+
+        <div class="project">
+          <div class="project-title">Portfolio <span class="small">| Domain: Portfolio | Web: React, TypeScript, Tailwind</span></div>
+          <div class="small"><a class="project-link" href="https://portfolio-phi-five-ao3r2tbobt.vercel.app/">https://portfolio-phi-five-ao3r2tbobt.vercel.app/</a></div>
+          <ul>
+            <li>Developed a responsive portfolio application to present projects, skills, and resume content in one recruiter-focused interface.</li>
+            <li>Built reusable React components to standardize section structure and simplify future content updates.</li>
+            <li>Implemented resume view and download workflows to improve recruiter access to application materials.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <div class="project-title">Encode LMS <span class="small">| Domain: LMS | Web: HTML, CSS, React.js</span></div>
+          <div class="small"><a class="project-link" href="https://encode-lms.vercel.app">https://encode-lms.vercel.app/</a></div>
+          <ul>
+            <li>Developed a modular learning management platform with reusable React components for lessons and course workflows.</li>
+            <li>Designed distraction-free screens to improve learner focus and simplify course completion flow.</li>
+            <li>Integrated an AI chatbot layer to provide contextual learning support during content navigation.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <div class="project-title">AI Notes <span class="small">| Domain: AI-notes | Web: HTML, CSS, React.js</span></div>
+          <div class="small"><a class="project-link" href="https://ai-notes-umber.vercel.app">https://ai-notes-umber.vercel.app/</a></div>
+          <ul>
+            <li>Developed an AI-enabled notes application to improve note capture, retrieval, and organization workflows.</li>
+            <li>Implemented scalable component architecture with a minimal UI to reduce cognitive load during usage.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <div class="project-title">FlavourEscape <span class="small">| Domain: Food Recipe | Web: HTML, CSS, Bootstrap, JavaScript</span></div>
+          <div class="small"><a class="project-link" href="https://flavour-escape.vercel.app">https://flavour-escape.vercel.app/</a></div>
+          <ul>
+            <li>Developed a responsive recipe discovery web application for efficient cuisine browsing across devices.</li>
+            <li>Implemented category-focused navigation and structured content sections to improve recipe discoverability.</li>
+            <li>Optimized typography, spacing, and visual hierarchy to improve readability and user browsing flow.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <div class="project-title">Maharashtra Tourism <span class="small">| Domain: Portfolio / Tourism | Web: HTML, CSS, JavaScript</span></div>
+          <div class="small"><a class="project-link" href="https://maharashtra-tourism-dusky.vercel.app">https://maharashtra-tourism-dusky.vercel.app/</a></div>
+          <ul>
+            <li>Developed a responsive tourism information website with structured destination pages and clear content grouping.</li>
+            <li>Designed visual hierarchy to improve discoverability of travel details and location context.</li>
+            <li>Improved navigation consistency and cross-device usability for smoother end-user journeys.</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <div class="project-title">Drum Kit <span class="small">| Domain: Interactive Music | Web: HTML, CSS, JavaScript</span></div>
+          <div class="small"><a class="project-link" href="https://drum-kit-umber-iota.vercel.app">https://drum-kit-umber-iota.vercel.app/</a></div>
+          <ul>
+            <li>Developed an interactive browser-based drum simulator with keyboard and mouse-triggered audio responses.</li>
+            <li>Implemented event-driven sound handling for real-time feedback and responsive interaction behavior.</li>
+            <li>Designed a lightweight interface focused on clear interaction mapping and usability.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Education</h2>
+        <div class="row">
+          <div><strong>B.E., Computer Engineering</strong><br /><span class="small">Rizvi College of Engineering, Mumbai</span></div>
+          <div class="right-col"><div class="date">2021 - 2024</div><div class="location">CGPA: 9.39</div></div>
+        </div>
+        <div class="row" style="margin-top: 5px">
+          <div><strong>HSC</strong><br /><span class="small">Asadullah Khan English High School & Jr College, Mumbai</span></div>
+          <div class="right-col"><div class="date">2019 - 2020</div><div class="location">81.23%</div></div>
+        </div>
+        <div class="row" style="margin-top: 5px">
+          <div><strong>SSC</strong><br /><span class="small">Asadullah Khan English High School & Jr College, Mumbai</span></div>
+          <div class="right-col"><div class="date">2018 - 2019</div><div class="location">92.60%</div></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Key Skills</h2>
+        <p class="small">
+          Web-based Application Development • Front-End Web Development • Software Development &
+          Testing • Interface Designing • Distributed Computing • Inventory Management • Supply Chain
+          Management • Unit Testing • Cross-Vertical Team Leadership • Data Organization & Management
+          • Coding & Troubleshooting • Architecture Design
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Technical Skills</h2>
+        <p class="small">
+          React, Node.js, HTML5, CSS, JavaScript, jQuery, C, C++, Python, MySQL, SQL, Git, MongoDB, Figma, Canva, Adobe Photoshop, Adobe Illustrator, UI/UX Design, Wireframing, Prototyping, Typography, Responsive Design
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Achivements</h2>
+        <ul>
+          <li>1st rank in SE - Achieved the top position in Second Year Engineering.</li>
+          <li>1st rank in SSC - Secured top position in SSC.</li>
+          <li>Miss Rizvi 2024 - Crowned in a prestigious college beauty pageant.</li>
+          <li>Team Leader - Led and managed group projects with effective teamwork and leadership.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Additional Information</h2>
+        <ul>
+          <li>Class Representative (CR) for SE, TE, BE.</li>
+          <li>Managed and curated content for meme page "@yasho_zari".</li>
+          <li>DOP for YouTube cooking channel "Cooking with zari sisters".</li>
+          <li>Hosted events in junior college with strong organization skills.</li>
+          <li>Languages: Hindi (Native), English (Professional), Marathi, Urdu.</li>
+          <li>Interests: Painting, Editing, Video Shooting, Fashion Designing.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
